@@ -1,5 +1,5 @@
 {
-  "name": "portfolio",
+  "name": "q14u",
   "private": true,
   "scripts": {
     "build": "next build"
